@@ -164,6 +164,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=your-username/advanced-c-challenges&type=Date)](https://star-history.com/#your-username/advanced-c-challenges&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=ibrahim317/c-challenges&type=Date)](https://star-history.com/#ibrahim317/c-challenges&Date)
 
 ---
