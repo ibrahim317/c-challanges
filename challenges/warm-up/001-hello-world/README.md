@@ -23,7 +23,7 @@ int hello_world(void);
 ```c
 int result = hello_world();
 // Output: Hello, World!
-// Returns: 13 (including newline)
+// Returns: 14 (including newline)
 ```
 
 ## Constraints
@@ -43,7 +43,7 @@ make test
 
 - Use `printf` to print the string
 - Remember that `printf` returns the number of characters printed
-- The string "Hello, World!\n" has 13 characters (including the newline)
+- The string "Hello, World!\n" has 14 characters (including the newline)
 
 ## Learning Objectives
 
