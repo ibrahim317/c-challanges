@@ -2,7 +2,7 @@
 
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c11 -g -O2
-LDFLAGS = -lcmocka -lpthread -lm -latomic
+LDFLAGS = -L/usr/local/lib -lcmocka -lpthread -lm -Wl,-rpath=/usr/local/lib -latomic
 
 TARGET = test_lock_free_stack
 SOURCES = test_challenge.c

@@ -112,7 +112,7 @@ EOF
 # Local Makefile that includes solution.c
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c11 -g -O2
-LDFLAGS = -lcmocka -lpthread -lm
+LDFLAGS = -L/usr/local/lib -lcmocka -lpthread -lm -Wl,-rpath=/usr/local/lib
 
 # Include solution.c in the build
 SOLUTION = solution.c

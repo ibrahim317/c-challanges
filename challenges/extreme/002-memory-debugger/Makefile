@@ -2,7 +2,7 @@
 
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c11 -g -O2
-LDFLAGS = -lcmocka -lpthread -lm
+LDFLAGS = -L/usr/local/lib -lcmocka -lpthread -lm -Wl,-rpath=/usr/local/lib
 
 TARGET = test_memory_debugger
 SOURCES = test_challenge.c
