@@ -1,4 +1,4 @@
-# Compiled Object files
+ Compiled Object files
 *.o
 *.obj
 
@@ -34,13 +34,8 @@ Thumbs.db
 *.log
 
 # CMocka test artifacts
-test_*.o
 test_*
-
-# User solutions (optional - uncomment if you don't want solutions tracked)
-# solution.c
-# solution.o
-
+!test_*.c
 # Valgrind output
 *.memcheck
 *.helgrind
